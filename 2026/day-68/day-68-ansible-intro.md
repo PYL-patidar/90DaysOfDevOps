@@ -90,10 +90,10 @@ The Control Node uses Inventory to identify Managed Nodes, reads Playbooks to un
 We need 2-3 EC2 instances to practice on.
 
 Use Terraform to provision 3 EC2 instances with:
-    - Amazon Linux 2 or Ubuntu 22.04
-    - t3.micro instance type
-    - A security group allowing SSH (port 22 and 80)
-    - A key pair for SSH access
+- Amazon Linux 2 or Ubuntu 22.04
+- t3.micro instance type
+- A security group allowing SSH (port 22 and 80)
+- A key pair for SSH access
 
 Verify you can SSH into each one from your control node:
 ```
