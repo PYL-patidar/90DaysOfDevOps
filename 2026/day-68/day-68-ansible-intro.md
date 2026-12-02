@@ -192,18 +192,18 @@ ansible all -i inventory.ini -m command -a "cat /tmp/hello.txt"
 ```
 ![](images/copy-file.png)
 
-### Q. What does --become do? When do you need it?
---become is used for privilege escalation in Ansible. It allows Ansible to execute tasks with elevated permissions, usually as root. We use it when performing administrative operations such as installing packages, managing services, and modifying system configuration files on managed nodes.
+### Q. What does `--become` do? When do you need it?
+`--become` is used for privilege escalation in Ansible. It allows Ansible to execute tasks with elevated permissions, usually as root. We use it when performing administrative operations such as installing packages, managing services, and modifying system configuration files on managed nodes.
 
 ## Task 6: Explore Inventory Groups and Patterns
 
 ### Q. What is a group of groups in Ansible?
 
-A group of groups is a parent group that contains multiple child groups. We use :children in the inventory file to define this relationship. It helps organize managed nodes based on their categories and allows us to execute tasks across multiple groups using a single parent group.
+A group of groups is a parent group that contains multiple child groups. We use `:children` in the inventory file to define this relationship. It helps organize managed nodes based on their categories and allows us to execute tasks across multiple groups using a single parent group.
 
-Remember: :children = Group of groups.
+Remember: `:children` = Group of groups.
 
-1. Create a group of groups -- add this to your inventory.ini:
+1. Create a group of groups -- add this to our inventory.ini:
 ```ini
 [application:children]
 web
