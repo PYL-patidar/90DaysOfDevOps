@@ -151,10 +151,10 @@ we can see green SUCCESS with "ping": "pong" for each host.
 ![](images/inventory-ping-output.png)
 
 Troubleshoot If ping fails:
-    - Check the SSH key path and permissions (chmod 400 your-key.pem)
-    - Check the security group allows SSH from your IP
-    - Check the ansible_user matches your AMI (ec2-user for Amazon Linux, ubuntu for Ubuntu)
-    - Disable host key checking `host_key_checking=False` 
+- Check the SSH key path and permissions (chmod 400 your-key.pem)
+- Check the security group allows SSH from your IP
+- Check the ansible_user matches your AMI (ec2-user for Amazon Linux, ubuntu for Ubuntu)
+- Disable host key checking `host_key_checking=False` 
 
 ## Task 5: Run Ad-Hoc Commands
 Ad-hoc commands let you run quick one-off tasks without writing a playbook.
