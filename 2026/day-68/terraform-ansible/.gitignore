@@ -1,0 +1,5 @@
+.terraform/
+*.tfstate
+*.tfstate.backup
+terra-automate-key
+terra-automate-key.pub
