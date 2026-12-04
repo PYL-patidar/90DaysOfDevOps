@@ -1,0 +1,28 @@
+---
+- name: Install and start nginx
+  hosts: app-server
+  become: true
+
+  tasks:
+
+    - name: Update all system packages
+      apt:
+        name: '*'
+        state: latest
+    
+    - name: Install nginx
+      apt:
+        name: nginx
+        state: present
+
+    - name: Start and Enable nginx 
+      service:
+        name: nginx
+        state: started
+        enabled: true
+
+    - name: Create a custom index page
+      copy:
+        content: "<h1>Deployed by Ansible - TerraWeek Server</h1>"
+        dest: /var/www/html/index.html
+
